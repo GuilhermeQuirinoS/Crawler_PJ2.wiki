@@ -8,7 +8,7 @@
 * 📝 **[Casos de Uso](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Casos-de-Uso)**
 * 🏷️ **[Especificação | UC01](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Especifica%C3%A7%C3%A3o-UC01-%7C-Buscar)**
 * 🏷️ **[Especificação | UC02](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Especifica%C3%A7%C3%A3o-UC02-%7C-Solicitar)**
-* 🏷️ **[Especificação | UC03](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Especificação-UC03-%7C-Emprestimo-de-Livro)**
+* 🏷️ **[Especificação | UC03](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Especifica%C3%A7%C3%A3o-UC03-%7C-Indexar)**
 
 ***
 
