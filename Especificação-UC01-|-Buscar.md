@@ -1,4 +1,4 @@
-| UC01  | - Buscar
+| UC01  |  Buscar
 |-------------------------|--------------------------------------------|
 | Atores                  | Usuário |
 | Sumário                 | Permite a busca por conteúdo no Crawler.            |
