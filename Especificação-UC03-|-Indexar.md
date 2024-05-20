@@ -58,5 +58,3 @@ Claro! Aqui está o caso de uso "Solicitar" formatado de acordo com o seu modelo
 - O sistema retorna um erro informando que o conteúdo não foi encontrado.
 
 ---
-
-Essa formatação segue o estilo solicitado e é adequada para inclusão em uma Wiki do GitHub ou outro documento similar.
