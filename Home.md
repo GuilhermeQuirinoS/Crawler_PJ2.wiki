@@ -5,7 +5,7 @@ Claro, aqui está o texto formatado para a Wiki do GitHub:
 # Projeto 02 | CC6522 | MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS | 
 ## WEB CRAWLER
 
-### Contexto:
+### Sumário:
 
 Um web crawler, também conhecido como "bot" ou "spider", é um programa automatizado que navega pela internet de forma sistemática e metódica. A principal função de um web crawler é visitar e coletar dados de páginas da web para indexação, armazenamento e posterior processamento. Aqui estão alguns pontos-chave sobre como funciona um web crawler e suas funcionalidades:
 
