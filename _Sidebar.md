@@ -21,10 +21,9 @@
 * 📝 **[Diagrama de Sequência: Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Indexar)**
 
 ***
-* 📋 **[Diagrama de Estado | Bibliotecario](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Bibliotecario)**
-* 📋 **[Diagrama de Estado | Cadastro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Cadastro)**
-* 📋 **[Diagrama de Estado | Livro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Livro)**
-* 📋 **[Diagrama de Estado | Multa](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Multa)**
+* 📋 **[Diagrama de Estado | Cadastrar](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Cadastrar)**
+* 📋 **[Diagrama de Estado | Solicitar](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Solicitar)**
+* 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
 
 ***
 * 📇 **[Diagrama de Atividade | Devolução do Livro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Atividade-%7C-Devolução-do-Livro)**
