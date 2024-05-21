@@ -21,8 +21,8 @@
 * 📝 **[Diagrama de Sequência: Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Indexar)**
 
 ***
-* 📋 **[Diagrama de Estado | Cadastrar](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Cadastrar)**
-* 📋 **[Diagrama de Estado | Solicitar](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Solicitar)**
+* 📋 **[Diagrama de Estado | Cadastrar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Cadastrar)**
+* 📋 **[Diagrama de Estado | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Solicitar)**
 * 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
 
 ***
