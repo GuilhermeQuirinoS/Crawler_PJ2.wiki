@@ -49,21 +49,4 @@ Um web crawler, também conhecido como "bot" ou "spider", é um programa automat
 5. **Coleta de Dados para Aplicativos Web**
    - Muitos aplicativos web dependem de crawlers para coletar e agregar informações de várias fontes.
 
-### Desafios e Considerações
 
-- **Respeito ao Robots.txt**
-  - Crawlers devem respeitar as diretrizes especificadas no arquivo `robots.txt` de um site, que indica quais partes do site podem ou não ser rastreadas.
-
-- **Carga no Servidor**
-  - Um crawler deve ser projetado para não sobrecarregar os servidores dos sites que visita, controlando a taxa de requisições.
-
-- **Gerenciamento de Dados**
-  - Armazenar e processar grandes volumes de dados coletados por crawlers requer sistemas robustos de armazenamento e gerenciamento de dados.
-
-### Conclusão
-
-Os web crawlers são ferramentas essenciais para a coleta e indexação de dados na web. Eles permitem que sistemas automatizados naveguem e coletem informações de forma eficiente e sistemática, servindo de base para motores de busca, aplicativos de análise de dados e muitas outras aplicações.
-
---- 
-
-Este formato facilita a leitura e compreensão do texto na Wiki do GitHub.
