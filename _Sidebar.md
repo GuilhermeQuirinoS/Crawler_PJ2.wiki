@@ -12,12 +12,13 @@
 
 ***
 
+* 📝 **[Diagrama de Classe](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Classe)**
+
+***
+
 * 📝 **[Diagrama de Sequência: Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Buscar)**
 * 📝 **[Diagrama de Sequência: Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Solicitar)**
 * 📝 **[Diagrama de Sequência: Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Indexar)**
-***
-
-* 📝 **[Diagrama de Sequência](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Sequência)**
 
 ***
 * 📋 **[Diagrama de Estado | Bibliotecario](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Estado-%7C-Bibliotecario)**
