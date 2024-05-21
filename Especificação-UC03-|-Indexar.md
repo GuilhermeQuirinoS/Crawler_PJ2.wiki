@@ -2,8 +2,8 @@
 |-------------------------|--------------------------------------------|
 | Atores                  | Sistema Webcrawler |
 | Sumário                 | Indexa os dados coletados para permitir buscas rápidas e precisas            |
-| Pré-Condições           | O webcrawler deve ter permissões para acessar e coletar dados de websites. O sistema deve estar configurado e em funcionamento. Dados já coletados estão disponíveis para processamento. |
-| Pós-Condições           | Dados coletados são armazenados em um índice estruturado. O índice está otimizado para buscas rápidas. O sistema de busca pode acessar o índice para retornar resultados relevantes. |
+| Pré-Condições           | O webcrawler deve ter permissões para acessar e coletar dados de websites; O sistema deve estar configurado e em funcionamento; Dados já coletados estão disponíveis para processamento. |
+| Pós-Condições           | Dados coletados são armazenados em um índice estruturado; O índice está otimizado para buscas rápidas; O sistema de busca pode acessar o índice para retornar resultados relevantes. |
 
 # Fluxo Principal
 
