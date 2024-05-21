@@ -1,5 +1,3 @@
-Claro, aqui está o texto formatado para a Wiki do GitHub:
-
 ---
 
 # Projeto 02 | CC6522 | MODELAGEM DE SOFTWARE ORIENTADO A OBJETOS | 
