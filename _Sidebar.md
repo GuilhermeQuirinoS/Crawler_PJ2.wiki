@@ -12,7 +12,7 @@
 
 ***
 
-* 📝 **[Diagrama de Classe](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Classe)**
+* 📝 **[Diagrama de Classe](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Classe)**
 
 ***
 
