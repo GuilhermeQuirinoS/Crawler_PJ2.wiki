@@ -1,1 +1,1 @@
-![](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/blob/main/diagrama_de_estado/diagrama_estado_solicitar.png)
+![](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/blob/main/diagrama_atividade/diagrama_atividade_solicitar.png)
