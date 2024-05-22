@@ -21,14 +21,13 @@
 * 📝 **[Diagrama de Sequência: Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Sequência:-Indexar)**
 
 ***
-* 📋 **[Diagrama de Estado | Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Buscar)**
-* 📋 **[Diagrama de Estado | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Solicitar)**
-* 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
+
 * 📋 **[Diagrama de Estado | Usuário](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Usuário)**
 * 📋 **[Diagrama de Estado | Armazenamento](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Armazenamento)**
 
 ***
-* 📇 **[Diagrama de Atividade | Devolução do Livro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Atividade-%7C-Devolução-do-Livro)**
-* 📇 **[Diagrama de Atividade | Emprestimo](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Atividade-%7C-Emprestimo)**
-* 📇 **[Diagrama de Atividade | Pagamento de Multa](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Atividade-%7C-Pagamento-de-Multa)**
+
+* 📇 **[Diagrama de Atividade | Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Buscar)**
+* 📇 **[Diagrama de Atividade | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Solicitar)**
+* 📇 **[Diagrama de Atividade | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
 
