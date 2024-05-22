@@ -24,6 +24,8 @@
 * 📋 **[Diagrama de Estado | Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Buscar)**
 * 📋 **[Diagrama de Estado | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Solicitar)**
 * 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
+* 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Usuário)**
+* 📋 **[Diagrama de Estado | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Armazenamento)**
 
 ***
 * 📇 **[Diagrama de Atividade | Devolução do Livro](https://github.com/GuilhermeQuirinoS/ModelagemDSoftware-PJ1/wiki/Diagrama-de-Atividade-%7C-Devolução-do-Livro)**
