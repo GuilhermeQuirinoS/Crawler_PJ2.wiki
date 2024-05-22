@@ -1,0 +1,1 @@
+![](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/blob/main/diagrama_de_estado/diagrama_de_estado_armazenamento.jpg)
