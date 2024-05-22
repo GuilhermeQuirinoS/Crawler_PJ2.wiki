@@ -27,7 +27,7 @@
 
 ***
 
-* 📇 **[Diagrama de Atividade | Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Buscar)**
-* 📇 **[Diagrama de Atividade | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Solicitar)**
-* 📇 **[Diagrama de Atividade | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Estado-%7C-Indexar)**
+* 📇 **[Diagrama de Atividade | Buscar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Atividade-%7C-Buscar)**
+* 📇 **[Diagrama de Atividade | Solicitar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Atividade-%7C-Solicitar)**
+* 📇 **[Diagrama de Atividade | Indexar](https://github.com/GuilhermeQuirinoS/Crawler_PJ2/wiki/Diagrama-de-Atividade-%7C-Indexar)**
 
